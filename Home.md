@@ -25,7 +25,7 @@ for C++ Compilation and benchmarking; and use
 
 for CUDA Compilation and benchmarking.
 
-Further instructions for running the code can be found in the README.me file contained in the branch.
+Detailed further instructions for running the code can be found in the [README.me file](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp/cxx/README.md) contained in the branch.
 To run the CUDA code on the Nautilus cluster which provides a cluster of GPUs, refer to the steps [here](https://docs.google.com/document/d/1MzZ2nO2dH18Yu8vYJJxm4JOFaNK6Q3_c9340InoGvgA/edit#heading=h.8tfhet5kpdbx).
 
 ### Testing Framework
@@ -35,5 +35,3 @@ The testing framework takes two input files (e.g., they can be baboons_python.cs
 Project website: [UCSD E4E/Baboons on the Move](https://e4e.ucsd.edu/baboons-on-the-move).
 
 [Baboons on the Move: Enhancing Understanding of Collective Decision Making through Automated Motion Detection from Aerial Drone Footage](https://kastner.ucsd.edu/wp-content/uploads/2020/10/admin/crutchfield2020baboons.pdf) by Christopher L. Crutchfield, Jake Sutton, Anh Ngo, Emmanuel Zadorian, Gabrielle Hourany, Dylan Nelson, Alvin Wang, Fiona McHenry-Crutchfield, Deborah Forster, Shirley C. Strum, Ryan Kastner, Curt Schurgers.
-
-
