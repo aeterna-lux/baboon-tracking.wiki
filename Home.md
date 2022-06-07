@@ -11,7 +11,7 @@ We have attempted to achieve a speedup of 5x as compared to the current Python i
 ## Organization of the Repo
 This repository is forked from [UCSD-E4E / baboon-tracking](https://github.com/UCSD-E4E/baboon-tracking). Most of our code can be found in the branch named [feature/cpp](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp), where we complete the C++ implementation, ensure functionality of the C++ and CUDA code bases, and perform benchmarking of the runtime performance, etc. Instructions for running the code can be found in the README.me file contained in the branch.
 
-We have also included supporting materials for better understanding our projects. They include reports, slides for class presentations and a video presentation. They can be found also under the branch [feature/cpp](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp) in a folder named "supporting materials."
+We have also included supporting materials for better understanding our projects. They include reports and slides for class presentations. They can be found also under the branch [feature/cpp](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp) in a folder named [supporting-materials](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp/supporting-materials).
 
 ## Helpful Links
 Project website: [UCSD E4E/Baboons on the Move](https://e4e.ucsd.edu/baboons-on-the-move).
