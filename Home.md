@@ -16,7 +16,7 @@ To run the CUDA code on the Nautilus cluster which provides a cluster of GPUs, r
 We have also included supporting materials for better understanding our projects. They include reports and slides for class presentations. They can be found also under the branch [feature/cpp](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp) in a folder named [supporting-materials](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp/supporting-materials).
 
 ### Testing Framework
-The testing framework takes two input files, baboons_python.csv (from the Python Implementation) and baboons_c++.csv (from the C++ Implementation). The framework then uses Python as a reference, evaluates the larger bounding boxes, and outputs the percentage of bounding boxes that have similar coordinates, i.e., the percentage of closely-matching bounding boxes (CMBBs), as well as the intersection of union of the CMBBs.
+The testing framework takes two input files (e.g., they can be baboons_python.csv from the Python Implementation and baboons_c++.csv from the C++ Implementation). The framework then uses one input file as a reference, evaluates the larger bounding boxes, and outputs the percentage of bounding boxes that have similar coordinates, i.e., the percentage of closely-matching bounding boxes (CMBBs), as well as the intersection of union of the CMBBs.
 
 ## Helpful Links
 Project website: [UCSD E4E/Baboons on the Move](https://e4e.ucsd.edu/baboons-on-the-move).
