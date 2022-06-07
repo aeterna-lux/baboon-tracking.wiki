@@ -1,0 +1,21 @@
+Welcome to the baboon-tracking wiki!
+
+## Brief Overview of Our Project
+
+Baboons are intelligent, social animals that live in troops, and scientists are interested in studying their group-level decision making. The Baboons on the Move project helps scientists study the social dynamics of a troop of baboons in Kenya, using drones to record baboon movement and activities. Video footage from the drones is post-processed to track individual baboons using computer vision technology.
+
+However, the current implementation takes a huge amount of time for post-processing, and one of the main reasons is that the implementation uses Python, which is an interpretive language. It remains unclear whether an implementation of the algorithms in a machine-level language, such as C++, can significantly improve the runtime performance. In this project, to speed up the runtime of post-processing, we complete an implementation in C++ and investigate the feasibility of parallelizing certain algorithms and implementing them in CUDA. 
+
+We have attempted to achieve a speedup of 5x as compared to the current Python implementation and set up a testing framework to validate the output results of our implementation, so that post-processing can be completed in a reasonable time frame without compromising on the quality of results. This lays the groundwork for potentially achieving real time post-processing in the future.
+
+## Organization of the Repo
+This repository is forked from [UCSD-E4E / baboon-tracking](https://github.com/UCSD-E4E/baboon-tracking). Most of our code can be found in the branch named [feature/cpp](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp), where we complete the C++ implementation, ensure functionality of the C++ and CUDA code bases, and perform benchmarking of the runtime performance, etc. Instructions for running the code can be found in the README.me file contained in the branch.
+
+We have also included supporting materials for better understanding our projects. They include reports, slides for class presentations and a video presentation. They can be found also under the branch [feature/cpp](https://github.com/aeterna-lux/baboon-tracking/tree/feature/cpp) in a folder named "supporting materials."
+
+## Helpful Links
+Project website: [UCSD E4E/Baboons on the Move](https://e4e.ucsd.edu/baboons-on-the-move).
+
+[Baboons on the Move: Enhancing Understanding of Collective Decision Making through Automated Motion Detection from Aerial Drone Footage](https://kastner.ucsd.edu/wp-content/uploads/2020/10/admin/crutchfield2020baboons.pdf) by Christopher L. Crutchfield, Jake Sutton, Anh Ngo, Emmanuel Zadorian, Gabrielle Hourany, Dylan Nelson, Alvin Wang, Fiona McHenry-Crutchfield, Deborah Forster, Shirley C. Strum, Ryan Kastner, Curt Schurgers.
+
+
